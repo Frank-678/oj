@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "AtCoder Beginner Contest 469_4b8df000"
+        },
+        {
+            "name": "C++: 调试当前文件",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "terminal": "integrated",
+            "stopOnEntry": false,
+            "sourceLanguages": [
+                "c++"
+            ],
+            "preLaunchTask": "C++: 编译当前文件"
+        },
+        {
+            "name": "Java: 调试当前文件",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal",
+            "stopOnEntry": false
+        }
+    ]
+}

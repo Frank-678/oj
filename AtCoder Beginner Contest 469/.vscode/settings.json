@@ -1,0 +1,30 @@
+{
+    "java.jdt.ls.java.home": "/usr/lib/jvm/java-21-openjdk",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "/usr/lib/jvm/java-21-openjdk",
+            "default": true
+        }
+    ],
+    "java.configuration.detectJdksAtStart": false,
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.outputPath": ".java-bin",
+    "java.project.resourceFilters": [
+        ".java-bin",
+        ".vscode",
+        ".*\\.cpp",
+        ".*\\.exe",
+        "compile_flags\\.txt",
+        "node_modules",
+        "\\.git"
+    ],
+    "java.debug.settings.console": "integratedTerminal",
+    "java.debug.settings.forceBuildBeforeLaunch": true,
+    "files.exclude": {
+        "**/.java-bin": true
+    },
+    "editor.hover.enabled": "off"
+}

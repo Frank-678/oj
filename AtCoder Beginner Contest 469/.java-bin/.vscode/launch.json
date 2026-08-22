@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C++: 调试当前文件",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "terminal": "integrated",
+            "stopOnEntry": false,
+            "sourceLanguages": [
+                "c++"
+            ],
+            "preLaunchTask": "C++: 编译当前文件"
+        },
+        {
+            "name": "Java: 调试当前文件",
+            "type": "java",
+            "request": "launch",
+            "mainClass": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal",
+            "stopOnEntry": false
+        }
+    ]
+}
